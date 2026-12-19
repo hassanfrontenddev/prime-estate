@@ -1,0 +1,1 @@
+import mongoose from 'mongoose'; export default async function connect(){if(!process.env.MONGO_URI)throw Error('MONGO_URI is required');await mongoose.connect(process.env.MONGO_URI);console.log('MongoDB connected')}

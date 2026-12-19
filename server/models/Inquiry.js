@@ -1,0 +1,1 @@
+import mongoose from 'mongoose';const schema=new mongoose.Schema({property:{type:mongoose.Schema.Types.ObjectId,ref:'Property'},user:{type:mongoose.Schema.Types.ObjectId,ref:'User'},name:{type:String,required:true},email:{type:String,required:true},message:{type:String,required:true}},{timestamps:true});export default mongoose.model('Inquiry',schema);
